@@ -1,0 +1,2053 @@
+{
+ "SYNTHETIC_DATA": true,
+ "generated_at": "2026-12-01T14:48:12.922697+00:00",
+ "method": "Saved models re-scored on the held-out grouped test split from train_models.py (GroupShuffleSplit by customer, 80/20, seed 42).",
+ "transaction_risk_classifier": {
+  "algorithm": "RandomForest",
+  "version": "2026.11.25",
+  "test_rows": 21553,
+  "positives": 160,
+  "deployed_threshold": 0.5,
+  "roc_auc": 0.9485,
+  "pr_auc": 0.8189,
+  "brier_score": 0.0048,
+  "log_loss": 0.0357,
+  "confusion_matrix": {
+   "tn": 21384,
+   "fp": 9,
+   "fn": 39,
+   "tp": 121
+  },
+  "at_threshold": {
+   "precision": 0.9308,
+   "recall": 0.7562,
+   "f1": 0.8345,
+   "flagged": 130,
+   "positives": 160,
+   "rows": 21553
+  },
+  "roc_curve": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "threshold": null
+   },
+   {
+    "x": 0.0004,
+    "y": 0.7562,
+    "threshold": 0.5128
+   },
+   {
+    "x": 0.0088,
+    "y": 0.8313,
+    "threshold": 0.2666
+   },
+   {
+    "x": 0.061,
+    "y": 0.8938,
+    "threshold": 0.1066
+   },
+   {
+    "x": 0.3601,
+    "y": 0.9313,
+    "threshold": 0.0172
+   },
+   {
+    "x": 0.5071,
+    "y": 0.9563,
+    "threshold": 0.0106
+   },
+   {
+    "x": 0.5526,
+    "y": 0.9625,
+    "threshold": 0.0093
+   },
+   {
+    "x": 0.5966,
+    "y": 0.9688,
+    "threshold": 0.0082
+   },
+   {
+    "x": 0.6138,
+    "y": 0.975,
+    "threshold": 0.0078
+   },
+   {
+    "x": 0.6416,
+    "y": 0.975,
+    "threshold": 0.0072
+   },
+   {
+    "x": 0.665,
+    "y": 0.9812,
+    "threshold": 0.0067
+   },
+   {
+    "x": 0.6802,
+    "y": 0.9812,
+    "threshold": 0.0063
+   },
+   {
+    "x": 0.6947,
+    "y": 0.9812,
+    "threshold": 0.006
+   },
+   {
+    "x": 0.7107,
+    "y": 0.9812,
+    "threshold": 0.0057
+   },
+   {
+    "x": 0.7196,
+    "y": 0.9812,
+    "threshold": 0.0056
+   },
+   {
+    "x": 0.734,
+    "y": 0.9812,
+    "threshold": 0.0053
+   },
+   {
+    "x": 0.7422,
+    "y": 0.9812,
+    "threshold": 0.0051
+   },
+   {
+    "x": 0.7504,
+    "y": 0.9812,
+    "threshold": 0.005
+   },
+   {
+    "x": 0.7596,
+    "y": 0.9812,
+    "threshold": 0.0048
+   },
+   {
+    "x": 0.7667,
+    "y": 0.9812,
+    "threshold": 0.0047
+   },
+   {
+    "x": 0.7749,
+    "y": 0.9812,
+    "threshold": 0.0045
+   },
+   {
+    "x": 0.7815,
+    "y": 0.9812,
+    "threshold": 0.0044
+   },
+   {
+    "x": 0.7899,
+    "y": 0.9812,
+    "threshold": 0.0043
+   },
+   {
+    "x": 0.7954,
+    "y": 0.9812,
+    "threshold": 0.0042
+   },
+   {
+    "x": 0.8025,
+    "y": 0.9812,
+    "threshold": 0.004
+   },
+   {
+    "x": 0.8133,
+    "y": 0.9812,
+    "threshold": 0.0038
+   },
+   {
+    "x": 0.8192,
+    "y": 0.9812,
+    "threshold": 0.0037
+   },
+   {
+    "x": 0.826,
+    "y": 0.9875,
+    "threshold": 0.0036
+   },
+   {
+    "x": 0.8336,
+    "y": 0.9875,
+    "threshold": 0.0034
+   },
+   {
+    "x": 0.8422,
+    "y": 0.9875,
+    "threshold": 0.0033
+   },
+   {
+    "x": 0.8493,
+    "y": 0.9875,
+    "threshold": 0.0031
+   },
+   {
+    "x": 0.8551,
+    "y": 0.9875,
+    "threshold": 0.003
+   },
+   {
+    "x": 0.8633,
+    "y": 0.9875,
+    "threshold": 0.0029
+   },
+   {
+    "x": 0.8677,
+    "y": 0.9875,
+    "threshold": 0.0028
+   },
+   {
+    "x": 0.8729,
+    "y": 0.9875,
+    "threshold": 0.0027
+   },
+   {
+    "x": 0.878,
+    "y": 0.9875,
+    "threshold": 0.0026
+   },
+   {
+    "x": 0.8838,
+    "y": 0.9875,
+    "threshold": 0.0025
+   },
+   {
+    "x": 0.8894,
+    "y": 0.9938,
+    "threshold": 0.0024
+   },
+   {
+    "x": 0.8956,
+    "y": 0.9938,
+    "threshold": 0.0023
+   },
+   {
+    "x": 0.9011,
+    "y": 0.9938,
+    "threshold": 0.0022
+   },
+   {
+    "x": 0.9061,
+    "y": 0.9938,
+    "threshold": 0.0021
+   },
+   {
+    "x": 0.9103,
+    "y": 0.9938,
+    "threshold": 0.002
+   },
+   {
+    "x": 0.9157,
+    "y": 0.9938,
+    "threshold": 0.002
+   },
+   {
+    "x": 0.9247,
+    "y": 0.9938,
+    "threshold": 0.0018
+   },
+   {
+    "x": 0.9298,
+    "y": 0.9938,
+    "threshold": 0.0017
+   },
+   {
+    "x": 0.9351,
+    "y": 0.9938,
+    "threshold": 0.0016
+   },
+   {
+    "x": 0.9424,
+    "y": 0.9938,
+    "threshold": 0.0015
+   },
+   {
+    "x": 0.9462,
+    "y": 0.9938,
+    "threshold": 0.0014
+   },
+   {
+    "x": 0.9511,
+    "y": 0.9938,
+    "threshold": 0.0013
+   },
+   {
+    "x": 0.9547,
+    "y": 0.9938,
+    "threshold": 0.0012
+   },
+   {
+    "x": 0.9584,
+    "y": 0.9938,
+    "threshold": 0.0011
+   },
+   {
+    "x": 0.9618,
+    "y": 0.9938,
+    "threshold": 0.001
+   },
+   {
+    "x": 0.9649,
+    "y": 0.9938,
+    "threshold": 0.0009
+   },
+   {
+    "x": 0.9679,
+    "y": 0.9938,
+    "threshold": 0.0008
+   },
+   {
+    "x": 0.9708,
+    "y": 0.9938,
+    "threshold": 0.0007
+   },
+   {
+    "x": 0.9736,
+    "y": 0.9938,
+    "threshold": 0.0006
+   },
+   {
+    "x": 0.9768,
+    "y": 0.9938,
+    "threshold": 0.0004
+   },
+   {
+    "x": 0.9804,
+    "y": 0.9938,
+    "threshold": 0.0004
+   },
+   {
+    "x": 0.9872,
+    "y": 0.9938,
+    "threshold": 0.0002
+   },
+   {
+    "x": 1.0,
+    "y": 1.0,
+    "threshold": 0.0
+   }
+  ],
+  "pr_curve": [
+   {
+    "x": 0.0,
+    "y": 1.0,
+    "threshold": 0.9999
+   },
+   {
+    "x": 0.8375,
+    "y": 0.3988,
+    "threshold": 0.2589
+   },
+   {
+    "x": 0.8562,
+    "y": 0.2036,
+    "threshold": 0.1872
+   },
+   {
+    "x": 0.8688,
+    "y": 0.1378,
+    "threshold": 0.1447
+   },
+   {
+    "x": 0.8812,
+    "y": 0.1048,
+    "threshold": 0.1146
+   },
+   {
+    "x": 0.8938,
+    "y": 0.085,
+    "threshold": 0.0911
+   },
+   {
+    "x": 0.8938,
+    "y": 0.0708,
+    "threshold": 0.0762
+   },
+   {
+    "x": 0.9062,
+    "y": 0.0615,
+    "threshold": 0.0657
+   },
+   {
+    "x": 0.9062,
+    "y": 0.0538,
+    "threshold": 0.0574
+   },
+   {
+    "x": 0.9062,
+    "y": 0.0479,
+    "threshold": 0.0509
+   },
+   {
+    "x": 0.9062,
+    "y": 0.0431,
+    "threshold": 0.0455
+   },
+   {
+    "x": 0.9125,
+    "y": 0.0394,
+    "threshold": 0.0409
+   },
+   {
+    "x": 0.9187,
+    "y": 0.0364,
+    "threshold": 0.0371
+   },
+   {
+    "x": 0.9187,
+    "y": 0.0336,
+    "threshold": 0.034
+   },
+   {
+    "x": 0.9187,
+    "y": 0.0312,
+    "threshold": 0.0314
+   },
+   {
+    "x": 0.9187,
+    "y": 0.0291,
+    "threshold": 0.029
+   },
+   {
+    "x": 0.925,
+    "y": 0.0275,
+    "threshold": 0.027
+   },
+   {
+    "x": 0.925,
+    "y": 0.0259,
+    "threshold": 0.0253
+   },
+   {
+    "x": 0.925,
+    "y": 0.0244,
+    "threshold": 0.0236
+   },
+   {
+    "x": 0.925,
+    "y": 0.0231,
+    "threshold": 0.0221
+   },
+   {
+    "x": 0.925,
+    "y": 0.022,
+    "threshold": 0.0208
+   },
+   {
+    "x": 0.925,
+    "y": 0.0209,
+    "threshold": 0.0196
+   },
+   {
+    "x": 0.925,
+    "y": 0.02,
+    "threshold": 0.0185
+   },
+   {
+    "x": 0.9313,
+    "y": 0.0192,
+    "threshold": 0.0175
+   },
+   {
+    "x": 0.9375,
+    "y": 0.0186,
+    "threshold": 0.0165
+   },
+   {
+    "x": 0.9437,
+    "y": 0.0179,
+    "threshold": 0.0156
+   },
+   {
+    "x": 0.9437,
+    "y": 0.0172,
+    "threshold": 0.0147
+   },
+   {
+    "x": 0.9437,
+    "y": 0.0166,
+    "threshold": 0.014
+   },
+   {
+    "x": 0.9437,
+    "y": 0.016,
+    "threshold": 0.0134
+   },
+   {
+    "x": 0.95,
+    "y": 0.0156,
+    "threshold": 0.0128
+   },
+   {
+    "x": 0.95,
+    "y": 0.015,
+    "threshold": 0.0121
+   },
+   {
+    "x": 0.95,
+    "y": 0.0146,
+    "threshold": 0.0115
+   },
+   {
+    "x": 0.9563,
+    "y": 0.0142,
+    "threshold": 0.011
+   },
+   {
+    "x": 0.9563,
+    "y": 0.0138,
+    "threshold": 0.0105
+   },
+   {
+    "x": 0.9563,
+    "y": 0.0134,
+    "threshold": 0.01
+   },
+   {
+    "x": 0.9625,
+    "y": 0.0131,
+    "threshold": 0.0096
+   },
+   {
+    "x": 0.9625,
+    "y": 0.0127,
+    "threshold": 0.0092
+   },
+   {
+    "x": 0.9625,
+    "y": 0.0123,
+    "threshold": 0.0087
+   },
+   {
+    "x": 0.9688,
+    "y": 0.0121,
+    "threshold": 0.0083
+   },
+   {
+    "x": 0.9688,
+    "y": 0.0118,
+    "threshold": 0.008
+   },
+   {
+    "x": 0.975,
+    "y": 0.0115,
+    "threshold": 0.0076
+   },
+   {
+    "x": 0.975,
+    "y": 0.0113,
+    "threshold": 0.0072
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0111,
+    "threshold": 0.0068
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0108,
+    "threshold": 0.0065
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0105,
+    "threshold": 0.0062
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0103,
+    "threshold": 0.0058
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0101,
+    "threshold": 0.0055
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0098,
+    "threshold": 0.0052
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0096,
+    "threshold": 0.0049
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0094,
+    "threshold": 0.0045
+   },
+   {
+    "x": 0.9812,
+    "y": 0.0092,
+    "threshold": 0.0042
+   },
+   {
+    "x": 0.9812,
+    "y": 0.009,
+    "threshold": 0.0039
+   },
+   {
+    "x": 0.9875,
+    "y": 0.0088,
+    "threshold": 0.0035
+   },
+   {
+    "x": 0.9875,
+    "y": 0.0087,
+    "threshold": 0.0032
+   },
+   {
+    "x": 0.9875,
+    "y": 0.0085,
+    "threshold": 0.0029
+   },
+   {
+    "x": 0.9938,
+    "y": 0.0083,
+    "threshold": 0.0025
+   },
+   {
+    "x": 0.9938,
+    "y": 0.0081,
+    "threshold": 0.0021
+   },
+   {
+    "x": 0.9938,
+    "y": 0.0079,
+    "threshold": 0.0016
+   },
+   {
+    "x": 0.9938,
+    "y": 0.0077,
+    "threshold": 0.001
+   },
+   {
+    "x": 1.0,
+    "y": 0.0074,
+    "threshold": 0.0
+   }
+  ],
+  "threshold_table": [
+   {
+    "threshold": 0.1,
+    "precision": 0.0929,
+    "recall": 0.8938,
+    "f1": 0.1683,
+    "flagged": 1539,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 1396,
+    "false_negatives": 17,
+    "alerts_per_1000": 71.41
+   },
+   {
+    "threshold": 0.2,
+    "precision": 0.2299,
+    "recall": 0.8562,
+    "f1": 0.3624,
+    "flagged": 596,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 459,
+    "false_negatives": 23,
+    "alerts_per_1000": 27.65
+   },
+   {
+    "threshold": 0.3,
+    "precision": 0.5157,
+    "recall": 0.8187,
+    "f1": 0.6329,
+    "flagged": 254,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 123,
+    "false_negatives": 29,
+    "alerts_per_1000": 11.78
+   },
+   {
+    "threshold": 0.4,
+    "precision": 0.7853,
+    "recall": 0.8,
+    "f1": 0.7926,
+    "flagged": 163,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 35,
+    "false_negatives": 32,
+    "alerts_per_1000": 7.56
+   },
+   {
+    "threshold": 0.5,
+    "precision": 0.9308,
+    "recall": 0.7562,
+    "f1": 0.8345,
+    "flagged": 130,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 9,
+    "false_negatives": 39,
+    "alerts_per_1000": 6.03
+   },
+   {
+    "threshold": 0.6,
+    "precision": 0.9516,
+    "recall": 0.7375,
+    "f1": 0.831,
+    "flagged": 124,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 6,
+    "false_negatives": 42,
+    "alerts_per_1000": 5.75
+   },
+   {
+    "threshold": 0.7,
+    "precision": 0.9587,
+    "recall": 0.725,
+    "f1": 0.8256,
+    "flagged": 121,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 5,
+    "false_negatives": 44,
+    "alerts_per_1000": 5.61
+   },
+   {
+    "threshold": 0.8,
+    "precision": 0.9804,
+    "recall": 0.625,
+    "f1": 0.7634,
+    "flagged": 102,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 2,
+    "false_negatives": 60,
+    "alerts_per_1000": 4.73
+   },
+   {
+    "threshold": 0.9,
+    "precision": 0.9873,
+    "recall": 0.4875,
+    "f1": 0.6527,
+    "flagged": 79,
+    "positives": 160,
+    "rows": 21553,
+    "false_positives": 1,
+    "false_negatives": 82,
+    "alerts_per_1000": 3.67
+   }
+  ],
+  "calibration": [
+   {
+    "bin": "0.0-0.1",
+    "predicted": 0.017,
+    "observed": 0.0008,
+    "count": 20014
+   },
+   {
+    "bin": "0.1-0.2",
+    "predicted": 0.1427,
+    "observed": 0.0064,
+    "count": 943
+   },
+   {
+    "bin": "0.2-0.3",
+    "predicted": 0.2392,
+    "observed": 0.0175,
+    "count": 342
+   },
+   {
+    "bin": "0.3-0.4",
+    "predicted": 0.3458,
+    "observed": 0.033,
+    "count": 91
+   },
+   {
+    "bin": "0.4-0.5",
+    "predicted": 0.4466,
+    "observed": 0.2121,
+    "count": 33
+   },
+   {
+    "bin": "0.5-0.6",
+    "predicted": 0.5448,
+    "observed": 0.5,
+    "count": 6
+   },
+   {
+    "bin": "0.6-0.7",
+    "predicted": 0.6403,
+    "observed": 0.6667,
+    "count": 3
+   },
+   {
+    "bin": "0.7-0.8",
+    "predicted": 0.7608,
+    "observed": 0.8421,
+    "count": 19
+   },
+   {
+    "bin": "0.8-0.9",
+    "predicted": 0.8564,
+    "observed": 0.9565,
+    "count": 23
+   },
+   {
+    "bin": "0.9-1.0",
+    "predicted": 0.9549,
+    "observed": 0.9873,
+    "count": 79
+   }
+  ],
+  "segments": {
+   "txn_type": [
+    {
+     "segment": "DEPOSIT",
+     "precision": 1.0,
+     "recall": 0.9434,
+     "f1": 0.9709,
+     "flagged": 50,
+     "positives": 53,
+     "rows": 3970
+    },
+    {
+     "segment": "PAYMENT",
+     "precision": 0.5385,
+     "recall": 0.2593,
+     "f1": 0.35,
+     "flagged": 13,
+     "positives": 27,
+     "rows": 10398
+    },
+    {
+     "segment": "TRANSFER",
+     "precision": 0.9423,
+     "recall": 0.8033,
+     "f1": 0.8673,
+     "flagged": 52,
+     "positives": 61,
+     "rows": 3809
+    },
+    {
+     "segment": "WITHDRAWAL",
+     "precision": 1.0,
+     "recall": 0.7895,
+     "f1": 0.8824,
+     "flagged": 15,
+     "positives": 19,
+     "rows": 3376
+    }
+   ],
+   "channel": [
+    {
+     "segment": "ATM",
+     "precision": 1.0,
+     "recall": 0.8919,
+     "f1": 0.9429,
+     "flagged": 33,
+     "positives": 37,
+     "rows": 3368
+    },
+    {
+     "segment": "BRANCH",
+     "precision": 0.9048,
+     "recall": 1.0,
+     "f1": 0.95,
+     "flagged": 21,
+     "positives": 19,
+     "rows": 1139
+    },
+    {
+     "segment": "MOBILE",
+     "precision": 0.875,
+     "recall": 0.28,
+     "f1": 0.4242,
+     "flagged": 8,
+     "positives": 25,
+     "rows": 8996
+    },
+    {
+     "segment": "WEB",
+     "precision": 0.9118,
+     "recall": 0.7848,
+     "f1": 0.8435,
+     "flagged": 68,
+     "positives": 79,
+     "rows": 8050
+    }
+   ]
+  },
+  "score_bins": [
+   0,
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   1.0
+  ],
+  "score_distribution": [
+   0.857189,
+   0.071405,
+   0.043753,
+   0.015868,
+   0.004222,
+   0.001531,
+   0.000278,
+   0.000139,
+   0.000882,
+   0.001067,
+   0.003665
+  ],
+  "feature_baseline": {
+   "log_amount": {
+    "mean": 9.0345,
+    "std": 1.7176
+   },
+   "hour": {
+    "mean": 14.1391,
+    "std": 4.2245
+   },
+   "is_weekend": {
+    "mean": 0.2837,
+    "std": 0.4508
+   },
+   "is_international": {
+    "mean": 0.0052,
+    "std": 0.0722
+   },
+   "location_risk": {
+    "mean": 0.0151,
+    "std": 0.2596
+   },
+   "txn_count_1h": {
+    "mean": 14.4065,
+    "std": 6.5262
+   },
+   "txn_count_24h": {
+    "mean": 63.0659,
+    "std": 44.6959
+   },
+   "amount_to_avg_ratio": {
+    "mean": 1.1142,
+    "std": 3.9656
+   },
+   "account_age_days": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "customer_risk_num": {
+    "mean": 0.2207,
+    "std": 0.5372
+   },
+   "near_threshold": {
+    "mean": 0.001,
+    "std": 0.0319
+   },
+   "amount_to_income_ratio": {
+    "mean": 0.291,
+    "std": 1.4487
+   },
+   "days_since_last_activity": {
+    "mean": 0.0023,
+    "std": 0.0059
+   },
+   "inflow_48h_log": {
+    "mean": 12.8905,
+    "std": 2.4091
+   }
+  }
+ },
+ "monthly_outflow_regressor": {
+  "algorithm": "LinearRegression",
+  "version": "2026.11.25",
+  "test_rows": 1754,
+  "mae": 67838.91,
+  "rmse": 191285.42,
+  "r2": 0.3469,
+  "median_absolute_error": 32630.88,
+  "bias_mean_error": 7210.25,
+  "within_20_percent": 0.175,
+  "within_50_percent": 0.3962,
+  "error_by_income_band": [
+   {
+    "band": "< 3 L",
+    "rows": 380,
+    "mae": 27961.3,
+    "median_actual": 14889.69
+   },
+   {
+    "band": "3\u201310 L",
+    "rows": 404,
+    "mae": 30918.69,
+    "median_actual": 28769.31
+   },
+   {
+    "band": "10\u201325 L",
+    "rows": 644,
+    "mae": 60419.18,
+    "median_actual": 59303.65
+   },
+   {
+    "band": "> 25 L",
+    "rows": 326,
+    "mae": 174733.31,
+    "median_actual": 156492.44
+   }
+  ],
+  "predicted_vs_actual": [
+   {
+    "actual": 47872.0,
+    "predicted": 47740.0
+   },
+   {
+    "actual": 28621.0,
+    "predicted": 22594.0
+   },
+   {
+    "actual": 147514.0,
+    "predicted": 159351.0
+   },
+   {
+    "actual": 103137.0,
+    "predicted": 99608.0
+   },
+   {
+    "actual": 28717.0,
+    "predicted": 104271.0
+   },
+   {
+    "actual": 840315.0,
+    "predicted": 159115.0
+   },
+   {
+    "actual": 409264.0,
+    "predicted": 321470.0
+   },
+   {
+    "actual": 150943.0,
+    "predicted": 116357.0
+   },
+   {
+    "actual": 1428.0,
+    "predicted": 4077.0
+   },
+   {
+    "actual": 278482.0,
+    "predicted": 310383.0
+   },
+   {
+    "actual": 42490.0,
+    "predicted": 88887.0
+   },
+   {
+    "actual": 14094.0,
+    "predicted": 50000.0
+   },
+   {
+    "actual": 28738.0,
+    "predicted": 86787.0
+   },
+   {
+    "actual": 79861.0,
+    "predicted": 75239.0
+   },
+   {
+    "actual": 27710.0,
+    "predicted": 8641.0
+   },
+   {
+    "actual": 34058.0,
+    "predicted": 186544.0
+   },
+   {
+    "actual": 142089.0,
+    "predicted": 252430.0
+   },
+   {
+    "actual": 202405.0,
+    "predicted": 82187.0
+   },
+   {
+    "actual": 53261.0,
+    "predicted": 102754.0
+   },
+   {
+    "actual": 16688.0,
+    "predicted": 8764.0
+   },
+   {
+    "actual": 20502.0,
+    "predicted": 6149.0
+   },
+   {
+    "actual": 80562.0,
+    "predicted": 123358.0
+   },
+   {
+    "actual": 279705.0,
+    "predicted": 168352.0
+   },
+   {
+    "actual": 20555.0,
+    "predicted": 26954.0
+   },
+   {
+    "actual": 99068.0,
+    "predicted": 1160307.0
+   },
+   {
+    "actual": 32295.0,
+    "predicted": 106447.0
+   },
+   {
+    "actual": 115165.0,
+    "predicted": 89531.0
+   },
+   {
+    "actual": 107311.0,
+    "predicted": 86417.0
+   },
+   {
+    "actual": 47806.0,
+    "predicted": 60766.0
+   },
+   {
+    "actual": 5503.0,
+    "predicted": 42933.0
+   },
+   {
+    "actual": 0.0,
+    "predicted": 55926.0
+   },
+   {
+    "actual": 52505.0,
+    "predicted": 32038.0
+   },
+   {
+    "actual": 72311.0,
+    "predicted": 106595.0
+   },
+   {
+    "actual": 7521.0,
+    "predicted": 25250.0
+   },
+   {
+    "actual": 165810.0,
+    "predicted": 78821.0
+   },
+   {
+    "actual": 10291.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 59079.0,
+    "predicted": 106925.0
+   },
+   {
+    "actual": 179900.0,
+    "predicted": 116229.0
+   },
+   {
+    "actual": 98305.0,
+    "predicted": 109890.0
+   },
+   {
+    "actual": 2825.0,
+    "predicted": 144369.0
+   },
+   {
+    "actual": 130524.0,
+    "predicted": 139185.0
+   },
+   {
+    "actual": 45012.0,
+    "predicted": 255098.0
+   },
+   {
+    "actual": 25047.0,
+    "predicted": 35116.0
+   },
+   {
+    "actual": 100752.0,
+    "predicted": 114241.0
+   },
+   {
+    "actual": 39007.0,
+    "predicted": 37252.0
+   },
+   {
+    "actual": 21951.0,
+    "predicted": 68831.0
+   },
+   {
+    "actual": 14767.0,
+    "predicted": 24696.0
+   },
+   {
+    "actual": 10513.0,
+    "predicted": 43677.0
+   },
+   {
+    "actual": 31484.0,
+    "predicted": 20889.0
+   },
+   {
+    "actual": 22363.0,
+    "predicted": 38047.0
+   },
+   {
+    "actual": 15826.0,
+    "predicted": 62801.0
+   },
+   {
+    "actual": 136775.0,
+    "predicted": 183519.0
+   },
+   {
+    "actual": 5473.0,
+    "predicted": 41037.0
+   },
+   {
+    "actual": 44885.0,
+    "predicted": 43600.0
+   },
+   {
+    "actual": 42071.0,
+    "predicted": 62857.0
+   },
+   {
+    "actual": 30089.0,
+    "predicted": 21691.0
+   },
+   {
+    "actual": 195404.0,
+    "predicted": 195596.0
+   },
+   {
+    "actual": 60194.0,
+    "predicted": 22342.0
+   },
+   {
+    "actual": 98065.0,
+    "predicted": 116019.0
+   },
+   {
+    "actual": 681762.0,
+    "predicted": 579971.0
+   },
+   {
+    "actual": 38574.0,
+    "predicted": 10446.0
+   },
+   {
+    "actual": 0.0,
+    "predicted": 46221.0
+   },
+   {
+    "actual": 74592.0,
+    "predicted": 182723.0
+   },
+   {
+    "actual": 37623.0,
+    "predicted": 87119.0
+   },
+   {
+    "actual": 14978.0,
+    "predicted": 64907.0
+   },
+   {
+    "actual": 4194.0,
+    "predicted": 23768.0
+   },
+   {
+    "actual": 13138.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 71820.0,
+    "predicted": 67240.0
+   },
+   {
+    "actual": 880240.0,
+    "predicted": 356644.0
+   },
+   {
+    "actual": 42800.0,
+    "predicted": 64134.0
+   },
+   {
+    "actual": 700933.0,
+    "predicted": 461163.0
+   },
+   {
+    "actual": 70737.0,
+    "predicted": 53958.0
+   },
+   {
+    "actual": 35538.0,
+    "predicted": 73197.0
+   },
+   {
+    "actual": 1617899.0,
+    "predicted": 1002729.0
+   },
+   {
+    "actual": 20510.0,
+    "predicted": 26456.0
+   },
+   {
+    "actual": 63058.0,
+    "predicted": 35088.0
+   },
+   {
+    "actual": 16102.0,
+    "predicted": 68861.0
+   },
+   {
+    "actual": 149214.0,
+    "predicted": 198375.0
+   },
+   {
+    "actual": 12389.0,
+    "predicted": 53927.0
+   },
+   {
+    "actual": 33202.0,
+    "predicted": 84968.0
+   },
+   {
+    "actual": 19326.0,
+    "predicted": 79263.0
+   },
+   {
+    "actual": 4751.0,
+    "predicted": 14316.0
+   },
+   {
+    "actual": 9023.0,
+    "predicted": 62264.0
+   },
+   {
+    "actual": 240287.0,
+    "predicted": 232338.0
+   },
+   {
+    "actual": 73978.0,
+    "predicted": 116282.0
+   },
+   {
+    "actual": 47392.0,
+    "predicted": 90152.0
+   },
+   {
+    "actual": 29103.0,
+    "predicted": 111978.0
+   },
+   {
+    "actual": 17307.0,
+    "predicted": 41929.0
+   },
+   {
+    "actual": 6522.0,
+    "predicted": 59319.0
+   },
+   {
+    "actual": 4295.0,
+    "predicted": 7081.0
+   },
+   {
+    "actual": 26704.0,
+    "predicted": 163469.0
+   },
+   {
+    "actual": 32021.0,
+    "predicted": 42207.0
+   },
+   {
+    "actual": 12380.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 12750.0,
+    "predicted": 99529.0
+   },
+   {
+    "actual": 0.0,
+    "predicted": 72516.0
+   },
+   {
+    "actual": 16547.0,
+    "predicted": 35598.0
+   },
+   {
+    "actual": 190387.0,
+    "predicted": 105646.0
+   },
+   {
+    "actual": 136853.0,
+    "predicted": 256645.0
+   },
+   {
+    "actual": 63818.0,
+    "predicted": 156305.0
+   },
+   {
+    "actual": 163012.0,
+    "predicted": 158924.0
+   },
+   {
+    "actual": 30900.0,
+    "predicted": 34557.0
+   },
+   {
+    "actual": 30211.0,
+    "predicted": 6152.0
+   },
+   {
+    "actual": 84821.0,
+    "predicted": 56562.0
+   },
+   {
+    "actual": 9130.0,
+    "predicted": 34909.0
+   },
+   {
+    "actual": 130588.0,
+    "predicted": 150981.0
+   },
+   {
+    "actual": 90546.0,
+    "predicted": 119873.0
+   },
+   {
+    "actual": 22345.0,
+    "predicted": 70018.0
+   },
+   {
+    "actual": 0.0,
+    "predicted": 61923.0
+   },
+   {
+    "actual": 30905.0,
+    "predicted": 55897.0
+   },
+   {
+    "actual": 22840.0,
+    "predicted": 27529.0
+   },
+   {
+    "actual": 38238.0,
+    "predicted": 46476.0
+   },
+   {
+    "actual": 6687.0,
+    "predicted": 14219.0
+   },
+   {
+    "actual": 40823.0,
+    "predicted": 63301.0
+   },
+   {
+    "actual": 42589.0,
+    "predicted": 26277.0
+   },
+   {
+    "actual": 29047.0,
+    "predicted": 80501.0
+   },
+   {
+    "actual": 208699.0,
+    "predicted": 202373.0
+   },
+   {
+    "actual": 200667.0,
+    "predicted": 164867.0
+   },
+   {
+    "actual": 30977.0,
+    "predicted": 85677.0
+   },
+   {
+    "actual": 20444.0,
+    "predicted": 68464.0
+   },
+   {
+    "actual": 54634.0,
+    "predicted": 65557.0
+   },
+   {
+    "actual": 36383.0,
+    "predicted": 26322.0
+   },
+   {
+    "actual": 218274.0,
+    "predicted": 223699.0
+   },
+   {
+    "actual": 35411.0,
+    "predicted": 103234.0
+   },
+   {
+    "actual": 203924.0,
+    "predicted": 230105.0
+   },
+   {
+    "actual": 137252.0,
+    "predicted": 305850.0
+   },
+   {
+    "actual": 129785.0,
+    "predicted": 104656.0
+   },
+   {
+    "actual": 28375.0,
+    "predicted": 46252.0
+   },
+   {
+    "actual": 119311.0,
+    "predicted": 81758.0
+   },
+   {
+    "actual": 136945.0,
+    "predicted": 292750.0
+   },
+   {
+    "actual": 24671.0,
+    "predicted": 17484.0
+   },
+   {
+    "actual": 22357.0,
+    "predicted": 92643.0
+   },
+   {
+    "actual": 12897.0,
+    "predicted": 10270.0
+   },
+   {
+    "actual": 521432.0,
+    "predicted": 371837.0
+   },
+   {
+    "actual": 0.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 14160.0,
+    "predicted": 28081.0
+   },
+   {
+    "actual": 34349.0,
+    "predicted": 57239.0
+   },
+   {
+    "actual": 212052.0,
+    "predicted": 145085.0
+   },
+   {
+    "actual": 500.0,
+    "predicted": 47761.0
+   },
+   {
+    "actual": 2240.0,
+    "predicted": 111070.0
+   },
+   {
+    "actual": 30023.0,
+    "predicted": 105157.0
+   },
+   {
+    "actual": 40052.0,
+    "predicted": 99170.0
+   },
+   {
+    "actual": 2844.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 31855.0,
+    "predicted": 74360.0
+   },
+   {
+    "actual": 17408.0,
+    "predicted": 17034.0
+   },
+   {
+    "actual": 782238.0,
+    "predicted": 472306.0
+   },
+   {
+    "actual": 204632.0,
+    "predicted": 218325.0
+   },
+   {
+    "actual": 50458.0,
+    "predicted": 71839.0
+   },
+   {
+    "actual": 61131.0,
+    "predicted": 55297.0
+   },
+   {
+    "actual": 8254.0,
+    "predicted": 42913.0
+   },
+   {
+    "actual": 49717.0,
+    "predicted": 67319.0
+   },
+   {
+    "actual": 54559.0,
+    "predicted": 33754.0
+   },
+   {
+    "actual": 36961.0,
+    "predicted": 45965.0
+   },
+   {
+    "actual": 175364.0,
+    "predicted": 186080.0
+   },
+   {
+    "actual": 68578.0,
+    "predicted": 18079.0
+   },
+   {
+    "actual": 36274.0,
+    "predicted": 54581.0
+   },
+   {
+    "actual": 232634.0,
+    "predicted": 224386.0
+   },
+   {
+    "actual": 37424.0,
+    "predicted": 16741.0
+   },
+   {
+    "actual": 466614.0,
+    "predicted": 322709.0
+   },
+   {
+    "actual": 182218.0,
+    "predicted": 76623.0
+   },
+   {
+    "actual": 363674.0,
+    "predicted": 216107.0
+   },
+   {
+    "actual": 113957.0,
+    "predicted": 212678.0
+   },
+   {
+    "actual": 38846.0,
+    "predicted": 22944.0
+   },
+   {
+    "actual": 10602.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 22780.0,
+    "predicted": 14648.0
+   },
+   {
+    "actual": 153723.0,
+    "predicted": 295848.0
+   },
+   {
+    "actual": 26101.0,
+    "predicted": 16076.0
+   },
+   {
+    "actual": 52333.0,
+    "predicted": 169581.0
+   },
+   {
+    "actual": 78496.0,
+    "predicted": 72855.0
+   },
+   {
+    "actual": 84074.0,
+    "predicted": 95310.0
+   },
+   {
+    "actual": 4310.0,
+    "predicted": 9588.0
+   },
+   {
+    "actual": 15987.0,
+    "predicted": 23683.0
+   },
+   {
+    "actual": 32806.0,
+    "predicted": 60899.0
+   },
+   {
+    "actual": 0.0,
+    "predicted": 4411.0
+   },
+   {
+    "actual": 823711.0,
+    "predicted": 408035.0
+   },
+   {
+    "actual": 138350.0,
+    "predicted": 72538.0
+   },
+   {
+    "actual": 186545.0,
+    "predicted": 216484.0
+   },
+   {
+    "actual": 73751.0,
+    "predicted": 104324.0
+   },
+   {
+    "actual": 172741.0,
+    "predicted": 158362.0
+   },
+   {
+    "actual": 120762.0,
+    "predicted": 135603.0
+   },
+   {
+    "actual": 82487.0,
+    "predicted": 222428.0
+   },
+   {
+    "actual": 35859.0,
+    "predicted": 62949.0
+   },
+   {
+    "actual": 121759.0,
+    "predicted": 49988.0
+   },
+   {
+    "actual": 120829.0,
+    "predicted": 93271.0
+   },
+   {
+    "actual": 43046.0,
+    "predicted": 97881.0
+   },
+   {
+    "actual": 201930.0,
+    "predicted": 137986.0
+   },
+   {
+    "actual": 9657.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 31031.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 59602.0,
+    "predicted": 98874.0
+   },
+   {
+    "actual": 66515.0,
+    "predicted": 104604.0
+   },
+   {
+    "actual": 25832.0,
+    "predicted": 31779.0
+   },
+   {
+    "actual": 51607.0,
+    "predicted": 25280.0
+   },
+   {
+    "actual": 22441.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 245898.0,
+    "predicted": 117484.0
+   },
+   {
+    "actual": 2549.0,
+    "predicted": 33415.0
+   },
+   {
+    "actual": 21519.0,
+    "predicted": 22643.0
+   },
+   {
+    "actual": 36090.0,
+    "predicted": 73901.0
+   },
+   {
+    "actual": 93726.0,
+    "predicted": 261595.0
+   },
+   {
+    "actual": 38630.0,
+    "predicted": 149679.0
+   },
+   {
+    "actual": 14973.0,
+    "predicted": 68941.0
+   },
+   {
+    "actual": 52514.0,
+    "predicted": 109520.0
+   },
+   {
+    "actual": 95421.0,
+    "predicted": 272232.0
+   },
+   {
+    "actual": 27934.0,
+    "predicted": 52137.0
+   },
+   {
+    "actual": 56734.0,
+    "predicted": 85593.0
+   },
+   {
+    "actual": 4482.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 20028.0,
+    "predicted": 60239.0
+   },
+   {
+    "actual": 50771.0,
+    "predicted": 143734.0
+   },
+   {
+    "actual": 52192.0,
+    "predicted": 281850.0
+   },
+   {
+    "actual": 139225.0,
+    "predicted": 90374.0
+   },
+   {
+    "actual": 19307.0,
+    "predicted": 30765.0
+   },
+   {
+    "actual": 202204.0,
+    "predicted": 476742.0
+   },
+   {
+    "actual": 100728.0,
+    "predicted": 143125.0
+   },
+   {
+    "actual": 35880.0,
+    "predicted": 82519.0
+   },
+   {
+    "actual": 129880.0,
+    "predicted": 129325.0
+   },
+   {
+    "actual": 87690.0,
+    "predicted": 162349.0
+   },
+   {
+    "actual": 39264.0,
+    "predicted": 89074.0
+   },
+   {
+    "actual": 364811.0,
+    "predicted": 305948.0
+   },
+   {
+    "actual": 71607.0,
+    "predicted": 37123.0
+   },
+   {
+    "actual": 11963.0,
+    "predicted": 11393.0
+   },
+   {
+    "actual": 23242.0,
+    "predicted": 28824.0
+   },
+   {
+    "actual": 340129.0,
+    "predicted": 341880.0
+   },
+   {
+    "actual": 498045.0,
+    "predicted": 55926.0
+   },
+   {
+    "actual": 69139.0,
+    "predicted": 54778.0
+   },
+   {
+    "actual": 92709.0,
+    "predicted": 136937.0
+   },
+   {
+    "actual": 42411.0,
+    "predicted": 59990.0
+   },
+   {
+    "actual": 3298.0,
+    "predicted": 28619.0
+   },
+   {
+    "actual": 9628.0,
+    "predicted": 6991.0
+   },
+   {
+    "actual": 268037.0,
+    "predicted": 168927.0
+   },
+   {
+    "actual": 13987.0,
+    "predicted": 62679.0
+   },
+   {
+    "actual": 42642.0,
+    "predicted": 69945.0
+   },
+   {
+    "actual": 82811.0,
+    "predicted": 68403.0
+   },
+   {
+    "actual": 22738.0,
+    "predicted": 113211.0
+   },
+   {
+    "actual": 232857.0,
+    "predicted": 268207.0
+   },
+   {
+    "actual": 43102.0,
+    "predicted": 159518.0
+   },
+   {
+    "actual": 104895.0,
+    "predicted": 210276.0
+   },
+   {
+    "actual": 64463.0,
+    "predicted": 104084.0
+   },
+   {
+    "actual": 25178.0,
+    "predicted": 89846.0
+   },
+   {
+    "actual": 9423.0,
+    "predicted": 73159.0
+   },
+   {
+    "actual": 22231.0,
+    "predicted": 1014.0
+   },
+   {
+    "actual": 41443.0,
+    "predicted": 120398.0
+   },
+   {
+    "actual": 12865.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 22748.0,
+    "predicted": 80670.0
+   },
+   {
+    "actual": 57041.0,
+    "predicted": 148414.0
+   },
+   {
+    "actual": 17215.0,
+    "predicted": 0.0
+   },
+   {
+    "actual": 187292.0,
+    "predicted": 124550.0
+   },
+   {
+    "actual": 4263.0,
+    "predicted": 36876.0
+   },
+   {
+    "actual": 54981.0,
+    "predicted": 131310.0
+   },
+   {
+    "actual": 76755.0,
+    "predicted": 70659.0
+   },
+   {
+    "actual": 442363.0,
+    "predicted": 434730.0
+   },
+   {
+    "actual": 30796.0,
+    "predicted": 78454.0
+   },
+   {
+    "actual": 8945.0,
+    "predicted": 12753.0
+   }
+  ]
+ },
+ "customer_segmentation": {
+  "algorithm": "KMeans",
+  "version": "2026.11.25",
+  "customers": 1000,
+  "silhouette": 0.2844,
+  "clusters": [
+   {
+    "cluster": 0,
+    "name": "Basic banking",
+    "customers": 216,
+    "silhouette": 0.3522
+   },
+   {
+    "cluster": 1,
+    "name": "Cash-intensive customers",
+    "customers": 220,
+    "silhouette": 0.2667
+   },
+   {
+    "cluster": 2,
+    "name": "Off-hours activity",
+    "customers": 4,
+    "silhouette": 0.6578
+   },
+   {
+    "cluster": 3,
+    "name": "Mainstream salaried",
+    "customers": 329,
+    "silhouette": 0.2654
+   },
+   {
+    "cluster": 4,
+    "name": "Frequent digital users",
+    "customers": 223,
+    "silhouette": 0.2551
+   },
+   {
+    "cluster": 5,
+    "name": "Internationally active",
+    "customers": 8,
+    "silhouette": 0.351
+   }
+  ]
+ }
+}

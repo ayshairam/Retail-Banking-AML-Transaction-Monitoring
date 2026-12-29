@@ -1,0 +1,60 @@
+{
+  "SYNTHETIC_DATA": true,
+  "rows": 108661,
+  "columns": [
+    "txn_id",
+    "customer_ref",
+    "timestamp",
+    "log_amount",
+    "hour",
+    "is_weekend",
+    "is_international",
+    "location_risk",
+    "txn_count_1h",
+    "txn_count_24h",
+    "amount_to_avg_ratio",
+    "account_age_days",
+    "customer_risk_num",
+    "near_threshold",
+    "amount_to_income_ratio",
+    "days_since_last_activity",
+    "inflow_48h_log",
+    "txn_type",
+    "channel",
+    "label_suspicious",
+    "typology"
+  ],
+  "missing_values": {},
+  "duplicate_txn_ids": 0,
+  "class_balance": {
+    "0": 107885,
+    "1": 776
+  },
+  "amount_describe": {
+    "count": 108661.0,
+    "mean": 32175.66,
+    "std": 134128.9,
+    "min": 47.51,
+    "25%": 2216.24,
+    "50%": 8534.52,
+    "75%": 27100.51,
+    "max": 24796533.66
+  },
+  "amount_outliers_iqr": 14781,
+  "outlier_treatment": "Kept: in AML the extreme values are the signal. Models use log(amount) and ratios instead of raw amounts.",
+  "top_label_correlations": {
+    "near_threshold": 0.356,
+    "amount_to_avg_ratio": 0.338,
+    "amount_to_income_ratio": 0.326,
+    "location_risk": 0.192,
+    "log_amount": 0.135,
+    "days_since_last_activity": 0.093
+  },
+  "figures": [
+    "eda_amount_histogram.png",
+    "eda_correlation_heatmap.png",
+    "eda_monthly_line.png",
+    "eda_rates_bar.png",
+    "eda_typologies_bar.png"
+  ]
+}

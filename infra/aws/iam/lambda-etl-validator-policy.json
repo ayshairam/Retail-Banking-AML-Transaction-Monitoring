@@ -1,0 +1,8 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {"Sid": "ReadLanding", "Effect": "Allow", "Action": "s3:GetObject", "Resource": "arn:aws:s3:::REPLACE_BUCKET/sentinelbank/landing/*"},
+    {"Sid": "WriteReports", "Effect": "Allow", "Action": "s3:PutObject", "Resource": "arn:aws:s3:::REPLACE_BUCKET/sentinelbank/validation/*"},
+    {"Sid": "Logs", "Effect": "Allow", "Action": ["logs:CreateLogGroup", "logs:CreateLogStream", "logs:PutLogEvents"], "Resource": "arn:aws:logs:REPLACE_REGION:REPLACE_ACCOUNT_ID:*"}
+  ]
+}

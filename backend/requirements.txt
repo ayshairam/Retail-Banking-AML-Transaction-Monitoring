@@ -1,0 +1,20 @@
+# SentinelBank AI API runtime (Python 3.12+)
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+email-validator==2.4.0
+python-multipart==0.0.34
+pymongo==4.20.1
+PyJWT==2.15.1
+pwdlib[argon2]==0.4.2
+argon2-cffi==25.1.0
+httpx==0.28.1
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+openpyxl==3.1.5
+reportlab==5.1.1
+boto3==1.44.11

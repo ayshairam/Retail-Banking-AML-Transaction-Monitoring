@@ -1,0 +1,32 @@
+{
+  "rows_extracted": 110609,
+  "columns_renamed": {},
+  "exact_duplicates_removed": 1635,
+  "duplicate_ids_removed": 0,
+  "amounts_reformatted": 1907,
+  "nulls_imputed": {
+    "channel": 1058,
+    "country": 499,
+    "counterparty_ref": 37767,
+    "description": 53
+  },
+  "rows_rejected": 313,
+  "rejection_reasons": {
+    "invalid or missing amount": 199,
+    "invalid or missing timestamp": 114
+  },
+  "rows_valid": 108661,
+  "rows_flagged": 273,
+  "flags": {
+    "large": 63,
+    "structuring": 102,
+    "high_risk_country": 51,
+    "night_cash": 60
+  },
+  "total_volume": 3496239339.94,
+  "date_range": [
+    "2025-11-01",
+    "2026-10-29"
+  ],
+  "duration_seconds": 5.54
+}

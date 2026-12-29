@@ -1,0 +1,2 @@
+# PySpark big-data ETL (installed in the Docker image when INSTALL_SPARK=true). Needs Java 17 or 21.
+pyspark==4.3.0

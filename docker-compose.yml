@@ -1,0 +1,68 @@
+# CBA demo (independent academic project): full local / single-EC2 stack.
+#
+#   cp backend/.env.example backend/.env          # set JWT_SECRET
+#   docker compose up -d --build                  # http://localhost:8080
+#   docker compose exec backend sh -c 'SEED_DEMO_PASSWORD=<choose one> python -m scripts.seed_demo --reset'
+#
+# AI (Ollama) - pick ONE:
+#   A) Ollama app on your computer (recommended on a Mac: uses the GPU):
+#        install from https://ollama.com/download, open it, then `ollama pull llama3.2:3b`
+#        (OLLAMA_BASE_URL defaults to http://host.docker.internal:11434)
+#   B) Ollama in a container:
+#        OLLAMA_BASE_URL=http://ollama:11434 docker compose --profile ollama up -d
+#        docker compose exec ollama ollama pull llama3.2:3b
+#
+# MongoDB is NOT published on the host: only containers on the internal network reach it.
+services:
+  mongo:
+    image: mongo:8.0
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      # initialise the single-node replica set on first start (required for transactions and change streams)
+      test: ["CMD", "mongosh", "--quiet", "--eval", "try { rs.status().ok } catch (e) { rs.initiate({_id:'rs0',members:[{_id:0,host:'mongo:27017'}]}).ok }"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 10s
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    volumes: [ollama-data:/root/.ollama]
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+      args:
+        INSTALL_SPARK: ${INSTALL_SPARK:-true}   # Java + PySpark for the big-data ETL job
+    env_file: ./backend/.env
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/?replicaSet=rs0
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      CORS_ORIGINS: http://localhost:8080
+      FRONTEND_BASE_URL: http://localhost:8080
+      DATA_DIR: /data
+      SPARK_OUTPUT_DIR: /app/storage/spark
+      SPARK_DRIVER_MEMORY: ${SPARK_DRIVER_MEMORY:-2g}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets Linux hosts reach Ollama on the host (Docker Desktop already does)
+    volumes:
+      - api-storage:/app/storage   # uploads, evidence files, Spark outputs (writable, owned by the app user)
+      - ./data:/data:ro            # datasets the PySpark job reads (read-only)
+    depends_on:
+      mongo: { condition: service_healthy }
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [backend]
+    restart: unless-stopped
+
+volumes:
+  mongo-data:
+  ollama-data:
+  api-storage:

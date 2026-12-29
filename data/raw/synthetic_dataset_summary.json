@@ -1,0 +1,23 @@
+{
+  "SYNTHETIC_DATA": true,
+  "customers": 1000,
+  "transactions_clean": 108974,
+  "rows_with_injected_issues": 110609,
+  "suspicious_rate": 0.0072,
+  "typology_counts": {
+    "NORMAL": 108221,
+    "VELOCITY": 296,
+    "PASS_THROUGH": 112,
+    "STRUCTURING": 105,
+    "NIGHT_CASH": 75,
+    "HIGH_RISK_GEO": 59,
+    "INCOME_MISMATCH": 54,
+    "DORMANT_REACTIVATION": 52
+  },
+  "label_noise_rows": 78,
+  "period": [
+    "2025-11-01T00:00:00+00:00",
+    "2026-10-31T23:59:00+00:00"
+  ],
+  "seed": 42
+}

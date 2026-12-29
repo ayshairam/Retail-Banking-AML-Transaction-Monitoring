@@ -1,64 +1,49 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
-import * as authService from '../services/authService';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { setUnauthorizedHandler, tokenStore } from "../api/client";
+import { Auth } from "../api/services";
 
 const AuthContext = createContext(null);
+export const STAFF_ROLES = ["EMPLOYEE", "COMPLIANCE_OFFICER", "ADMIN"];
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
-  const [customer, setCustomer] = useState(null);
-  const [account, setAccount] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [sessionMessage, setSessionMessage] = useState(null);
 
-  useEffect(() => {
-    const storedUser = localStorage.getItem('cba_user');
-    const storedCustomer = localStorage.getItem('cba_customer');
-    const storedAccount = localStorage.getItem('cba_account');
-    if (storedUser) setUser(JSON.parse(storedUser));
-    if (storedCustomer) setCustomer(JSON.parse(storedCustomer));
-    if (storedAccount) setAccount(JSON.parse(storedAccount));
-    setLoading(false);
+  const clear = useCallback((reason) => {
+    tokenStore.clear();
+    setUser(null);
+    if (reason) setSessionMessage(reason);
   }, []);
 
-  function persistSession({ token, user: u, customer: c, account: a }) {
-    localStorage.setItem('cba_token', token);
-    localStorage.setItem('cba_user', JSON.stringify(u));
-    if (c) localStorage.setItem('cba_customer', JSON.stringify(c));
-    if (a) localStorage.setItem('cba_account', JSON.stringify(a));
-    setUser(u);
-    setCustomer(c || null);
-    setAccount(a || null);
-  }
+  useEffect(() => {
+    setUnauthorizedHandler((code) => clear(code === "TOKEN_EXPIRED" ? "Your session expired. Please sign in again." : "Please sign in to continue."));
+    if (!tokenStore.get()) { setLoading(false); return; }
+    Auth.me().then(setUser).catch(() => clear()).finally(() => setLoading(false));
+  }, [clear]);
 
-  async function login(payload) {
-    const result = await authService.login(payload);
-    persistSession(result);
-    return result;
-  }
+  const login = useCallback(async (email, password) => {
+    const res = await Auth.login({ email, password });
+    tokenStore.set(res.access_token);
+    setUser(res.user);
+    setSessionMessage(null);
+    return res.user;
+  }, []);
 
-  async function register(payload) {
-    const result = await authService.register(payload);
-    persistSession(result);
-    return result;
-  }
+  const logout = useCallback(async () => {
+    try { await Auth.logout(); } catch { /* token may already be invalid */ }
+    clear();
+  }, [clear]);
 
-  async function logout() {
-    await authService.logout();
-    localStorage.removeItem('cba_token');
-    localStorage.removeItem('cba_user');
-    localStorage.removeItem('cba_customer');
-    localStorage.removeItem('cba_account');
-    setUser(null);
-    setCustomer(null);
-    setAccount(null);
-  }
-
-  const value = { user, customer, account, loading, login, register, logout, setAccount };
+  const value = useMemo(() => ({
+    user, loading, login, logout, sessionMessage,
+    isStaff: !!user && STAFF_ROLES.includes(user.role),
+    isCompliance: !!user && ["COMPLIANCE_OFFICER", "ADMIN"].includes(user.role),
+    isAdmin: user?.role === "ADMIN",
+  }), [user, loading, login, logout, sessionMessage]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
 
-export function useAuth() {
-  const ctx = useContext(AuthContext);
-  if (!ctx) throw new Error('useAuth must be used within an AuthProvider');
-  return ctx;
-}
+export const useAuth = () => useContext(AuthContext);
+export const homeFor = (user) => (!user ? "/login" : STAFF_ROLES.includes(user.role) ? "/compliance" : "/app");

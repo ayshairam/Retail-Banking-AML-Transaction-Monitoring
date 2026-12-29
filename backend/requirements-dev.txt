@@ -1,0 +1,6 @@
+-r requirements.txt
+# training, EDA, big-data demo and tests
+matplotlib==3.11.2
+seaborn==0.13.2
+-r requirements-spark.txt
+pytest==9.2.0

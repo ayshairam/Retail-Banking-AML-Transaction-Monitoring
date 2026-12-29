@@ -1,0 +1,6 @@
+[
+  {"Notification": {"NotificationType": "ACTUAL", "ComparisonOperator": "GREATER_THAN", "Threshold": 50, "ThresholdType": "PERCENTAGE"},
+   "Subscribers": [{"SubscriptionType": "EMAIL", "Address": "REPLACE_WITH_TEAM_EMAIL"}]},
+  {"Notification": {"NotificationType": "FORECASTED", "ComparisonOperator": "GREATER_THAN", "Threshold": 100, "ThresholdType": "PERCENTAGE"},
+   "Subscribers": [{"SubscriptionType": "EMAIL", "Address": "REPLACE_WITH_TEAM_EMAIL"}]}
+]

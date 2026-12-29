@@ -1,0 +1,7 @@
+{
+  "BudgetName": "sentinelbank-monthly",
+  "BudgetLimit": {"Amount": "15", "Unit": "USD"},
+  "TimeUnit": "MONTHLY",
+  "BudgetType": "COST",
+  "CostFilters": {"TagKeyValue": ["user:Project$SentinelBankAI"]}
+}
